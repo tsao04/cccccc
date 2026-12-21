@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "為你好－16:9 電視白色版",
+  "short_name": "為你好・電視",
+  "lang": "zh-Hant",
+  "description": "固定 16:9 電視投屏、白色微陰影動態物件、背對背感測器校正與離線展示。",
+  "start_url": "./index.html?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#dc876e",
+  "theme_color": "#dc876e",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
